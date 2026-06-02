@@ -1,0 +1,22 @@
+# Gradle - Diretórios de compilação e cache
+.gradle/
+build/
+**/build/
+
+# Kotlin - Cache de compilação (especialmente importante a partir do Kotlin 2.0)
+.kotlin/
+
+# IntelliJ IDEA / Android Studio
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Configurações locais e segredos
+local.properties
+.env
+
+# Sistema Operacional
+.DS_Store
+Thumbs.db
